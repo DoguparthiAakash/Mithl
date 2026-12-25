@@ -15,6 +15,12 @@
 
 </div>
 
+
+## 🤖 Development & AI Attribution
+
+- **Previous Phase**: Vibe-coded with **Gemini Flash** (**Free** plan).
+- **Current Phase**: Developed / vibe-coded with **Gemini Hydrogen** (**Pro Trial** plan).
+
 ## 🌌 Overview
 
 **Mithl-OS** is a high-performance, independent operating system built from scratch with a singular vision: **Speed, Aesthetics, and Control**. Designed from the ground up, it eliminates decades of legacy bloat to provide a premium, distraction-free environment for creators and developers.
